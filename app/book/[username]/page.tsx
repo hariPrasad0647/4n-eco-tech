@@ -1,5 +1,5 @@
 import { useState, useMemo } from "react";
-import { useApp } from "@/hooks/useAppContext";
+import { useApp } from "@/app/hooks/useAppContext";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
